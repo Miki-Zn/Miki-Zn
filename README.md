@@ -10,4 +10,4 @@ Cybersecurity & Digital Forensics (DFIR) specialist transitioning from a strong 
 **Focus Areas & Toolkit:**
 `Python` `Linux` `Windows` `Bash` `Docker` `SQL` `SIEM Concepts` `Log Analysis` `Incident Response` `DFIR` `OSINT`
 
-[LinkedIn](https://www.linkedin.com/in/michael-znamenshchykov)
+
